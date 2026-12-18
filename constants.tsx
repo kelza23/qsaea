@@ -2,7 +2,7 @@ import React from 'react';
 import { ComparisonData, RealWorldProblem } from './types';
 import { Calculator, Target, Shuffle, BarChart3, Search, Settings } from 'lucide-react';
 
-export const PAPER_TITLE = "Learning-Based Surrogate-Assisted Modelling Strategy Selection for Expensive Constrained Multi-objective Optimisation";
+export const PAPER_TITLE = "Learning-Based Surrogate-Assisted Modeling Strategy Selection for Expensive Constrained Multiobjective Optimization";
 export const AUTHORS = ["Zheng Cai", "Yit Hong Choo", "Tao Zhou", "Vu Le", "Wei Hong Lim", "Chee Peng Lim"];
 
 export const ABSTRACT_SUMMARY = `
@@ -70,8 +70,8 @@ export const FLOW_STEPS = [
   {
     id: 'init',
     title: 'Initialisation',
-    description: 'Initialize Population (P) and Q-Tables',
-    details: 'The algorithm starts by generating an initial population using Latin Hypercube Sampling. Two Q-tables (Q1, Q2) are initialized to zero to facilitate the Double Q-Learning process.',
+    description: 'Initialise Population (P) and Q-Tables',
+    details: 'The algorithm starts by generating an initial population using Latin Hypercube Sampling. Two Q-tables (Q1, Q2) are initialised to zero to facilitate the Double Q-Learning process.',
     icon: <Shuffle className="w-6 h-6" />
   },
   {

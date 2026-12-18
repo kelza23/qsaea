@@ -26,7 +26,7 @@ const DoubleQLearning: React.FC = () => {
                 </div>
                 <div className="flex items-start">
                    <div className="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600 font-bold mr-4 flex-shrink-0">3</div>
-                   <p className="text-slate-700">Updates only one table randomly to reduce maximization bias.</p>
+                   <p className="text-slate-700">Updates only one table randomly to reduce maximisation bias.</p>
                 </div>
              </div>
           </div>

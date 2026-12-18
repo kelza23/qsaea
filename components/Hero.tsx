@@ -11,7 +11,7 @@ const Hero: React.FC = () => {
           <div className="flex-1">
             <div className="inline-flex items-center space-x-2 bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium mb-6">
               <FileText size={16} />
-              <span>IEEE Transactions on Evolutionary Computation (2025)</span>
+              <span>IEEE Transactions on Evolutionary Computation (2026)</span>
             </div>
             <h1 className="text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-6 font-serif">
               {PAPER_TITLE}
@@ -41,7 +41,7 @@ const Hero: React.FC = () => {
               </li>
               <li className="flex items-start">
                 <span className="flex-shrink-0 w-6 h-6 rounded-full bg-teal-500 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">3</span>
-                <span>Outperforms state-of-the-art on <strong className="text-teal-200">33 benchmarks</strong> and 5 real-world problems.</span>
+                <span>We compared the algorithm with other methods on <strong className="text-teal-200">benchmark problems</strong> and engineering design tasks.</span>
               </li>
             </ul>
           </div>

@@ -23,7 +23,7 @@ const RealWorldApps: React.FC = () => {
         <div className="text-center mb-12">
             <h2 className="text-3xl font-bold font-serif mb-4">Real-World Applications</h2>
             <p className="text-slate-400 max-w-2xl mx-auto">
-                The algorithm was validated on five complex mechanical design problems, demonstrating robustness in high-stakes engineering scenarios.
+                We tested the algorithm on five mechanical design problems, each with different objectives and constraints.
             </p>
         </div>
 

@@ -1,5 +1,5 @@
 {
-  "name": "QSAEA Visualizer",
-  "description": "Interactive visualization of the QSAEA research paper: Learning-Based Surrogate-Assisted Modelling Strategy Selection for Expensive Constrained Multi-objective Optimisation.",
+  "name": "QSAEA Visualiser",
+  "description": "Interactive visualisation of the QSAEA research paper: Learning-Based Surrogate-Assisted Modeling Strategy Selection for Expensive Constrained Multiobjective Optimization.",
   "requestFramePermissions": []
 }

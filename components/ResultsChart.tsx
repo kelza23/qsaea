@@ -43,9 +43,9 @@ const ResultsChart: React.FC = () => {
         <div className="mt-8 bg-blue-50 border border-blue-100 rounded-lg p-6 flex items-start">
             <Trophy className="w-6 h-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
             <div>
-                <h4 className="font-bold text-blue-900 mb-1">Superior Performance</h4>
+                <h4 className="font-bold text-blue-900 mb-1">Reading the chart</h4>
                 <p className="text-blue-800 text-sm">
-                    QSAEA achieved the lowest IGD scores in <strong>25 out of 33</strong> benchmark problems compared to 7 state-of-the-art competitors. The dynamic strategy selection allows it to avoid local optima (seen in DAS-CMOP1) and handle complex constraint landscapes better than fixed-strategy methods.
+                    Compare the bars of the same colour across algorithms. A <strong>lower mean IGD</strong> indicates a better result on that problem. The zero shown for HeE-MOEA on MW1 represents a missing result.
                 </p>
             </div>
         </div>
